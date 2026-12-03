@@ -80,8 +80,6 @@ Building technical expertise in AI systems while leveraging software engineering
 </table>
 
 
-
-
 ## 💬 Ask Me About
 
 AI Engineering · Agile Delivery · Project Management · Workflow Automation · AI Transformation · Technology & Public Policy
