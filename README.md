@@ -10,7 +10,6 @@ I'm interested in bridging the gap between **business challenges and technical e
 ## 🚀 What I'm Working On
 
 - 🤖 **AI Engineering** — Building practical AI applications, intelligent agents, and workflow automation solutions.
-- 🎯 **Forward Deployed Engineering** — Developing the skills to translate complex business problems into scalable, production-ready AI solutions.
 - 🏗️ **AI Transformation** — Exploring how organizations can redesign processes and integrate AI effectively.
 
 ## 🌱 Currently Learning
