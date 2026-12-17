@@ -1,6 +1,6 @@
 # Hi, I'm Ellai 👋
 
-**Technology Project Manager | AI Engineering Enthusiast**
+**Technology Project Manager | AI Engineering Enthusiast** 
 
 I am committed to mastering business problem-solving, continuous process improvement, and understanding the evolution and direction of artificial intelligence.
 
